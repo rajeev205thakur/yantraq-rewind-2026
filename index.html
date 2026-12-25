@@ -220,7 +220,7 @@ function initLanding(){
   const gd=document.getElementById('grid-dir'), gc=document.getElementById('grid-core');
   Object.values(DATA.members).forEach(m=>{
     const el=document.createElement('div');
-    el.className='m-card'+(m.tier==='director'?' director':'');
+    el.className='m-card director';
     el.onclick=()=>openMember(m.id);
     el.innerHTML=`<div class="m-badge">${m.tier==='director'?'Director | Top 0.01%':'Core Ops | Top 0.1%'}</div><div class="m-name">${m.name}</div><div class="m-role">${m.archetype}</div><div class="m-cta">Open 9-Slide Rewind &rarr;</div>`;
     (m.tier==='director'?gd:gc).appendChild(el);
@@ -231,7 +231,7 @@ function openMember(id){
   curM=m; slideIdx=0; stopAuto();
   document.getElementById('landing').style.display='none';
   document.getElementById('story').style.display='flex';
-  document.getElementById('stage').className='stage'+(m.tier==='director'?' dir-mode':'');
+  document.getElementById('stage').className='stage dir-mode';
   buildSlides(m); showSlide(0);
   try{history.replaceState(null,'','?m='+id);}catch(e){}
   window.scrollTo(0,0);
