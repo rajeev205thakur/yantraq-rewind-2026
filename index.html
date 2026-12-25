@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=5.0,viewport-fit=cover">
+<meta name="theme-color" content="#031B44">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="YantraQ AI Rewind 2026">
+<meta property="og:image" content="https://rajeev205thakur.github.io/yantraq-rewind-2026/assets/yq_circle_badge.png">
+<meta property="og:url" content="https://rajeev205thakur.github.io/yantraq-rewind-2026/">
+<meta property="og:description" content="23,053 messages, 1,131 contributors, 44+ languages, and 9 initiatives. The Geometry of Possibility.">
+<link rel="icon" type="image/png" href="./assets/yq_favicon_180.png">
+<link rel="apple-touch-icon" href="./assets/yq_favicon_180.png">
+<title>YantraQ AI | Rewind 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#021230;--navy:#031B44;--orange:#F97902;--orange2:#FF9A33;--gold:#E8B86D;--sky:#59A5D8;--text:#F8FAFC;--muted:rgba(248,250,252,.72);--card:rgba(255,255,255,.065);--border:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100vh;min-height:100dvh;width:100%;max-width:100%;background:var(--bg);color:var(--text);font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;overflow-x:hidden;position:relative}
+#landing,#story{width:100%;max-width:100%;overflow-x:hidden}
+.l-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:13px;width:100%;max-width:900px;min-width:0}
+.m-card{min-width:0;max-width:100%}
+.stage>*,.slide,.slide>*{min-width:0;max-width:100%}
+.cover-name,.st-title,.lead,.l-sub,.l-pill,.eyebrow{overflow-wrap:break-word;word-wrap:break-word}
+#bg-canvas{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55}
+#confetti-canvas{position:fixed;inset:0;z-index:99;pointer-events:none}
+#landing{position:relative;z-index:2;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(32px + env(safe-area-inset-top)) 18px calc(32px + env(safe-area-inset-bottom));text-align:center;background:radial-gradient(circle at 80% 18%,rgba(249,121,2,.24),transparent 42%),radial-gradient(circle at 18% 82%,rgba(89,165,216,.18),transparent 44%)}
+.l-logo{width:104px;height:104px;margin-bottom:18px;filter:drop-shadow(0 16px 36px rgba(0,0,0,.5));animation:fl 4.2s ease-in-out infinite}
+.l-logo img{width:100%;height:100%;object-fit:contain}
+.l-pill{display:inline-block;padding:6px 16px;border-radius:999px;background:rgba(249,121,2,.18);border:1px solid rgba(249,121,2,.5);color:#FFC080;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.l-title{font-size:clamp(32px,6.5vw,58px);font-weight:800;line-height:1.08;margin-top:14px;letter-spacing:-.8px}
+.l-title span{background:linear-gradient(90deg,var(--gold),var(--orange));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.l-sub{max-width:650px;margin:12px auto 26px;color:var(--muted);font-size:clamp(13.5px,3.2vw,15px);line-height:1.62}
+.l-sec{font-size:10.5px;letter-spacing:2.4px;text-transform:uppercase;color:rgba(255,255,255,.52);margin:14px 0 10px;font-weight:600}
+.l-grid-old-removed{display:none}
+.m-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 18px;text-align:left;cursor:pointer;transition:transform .22s,border-color .22s,background .22s;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.m-card:hover,.m-card:active{transform:translateY(-4px);border-color:var(--orange);background:rgba(255,255,255,.11)}
+.m-card.director{border-color:rgba(232,184,109,.38);background:linear-gradient(145deg,rgba(232,184,109,.12),rgba(255,255,255,.04))}
+.m-card.director:hover{border-color:var(--gold)}
+.m-badge{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px;background:rgba(249,121,2,.24);color:#FFC994}
+.m-card.director .m-badge{background:rgba(232,184,109,.24);color:#F6D59B}
+.m-name{font-size:19px;font-weight:700;color:#fff}.m-role{font-size:12px;color:var(--muted);margin-top:3px}
+.m-cta{margin-top:14px;font-size:13px;font-weight:600;color:var(--orange2)}.m-card.director .m-cta{color:var(--gold)}
+.l-foot{margin-top:26px;font-size:12px;color:rgba(255,255,255,.58);line-height:1.6}
+.l-foot em{font-family:'Playfair Display',Georgia,serif;font-size:15px;color:#fff}
+.l-links a{color:var(--orange2);text-decoration:none;margin:0 6px;font-weight:500}
+#story{display:none;position:relative;z-index:2;min-height:100dvh;flex-direction:column;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 12px calc(18px + env(safe-area-inset-bottom))}
+.topbar{width:100%;max-width:980px;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.tb-left{display:flex;align-items:center;gap:9px;cursor:pointer;min-width:0}
+.tb-logo{width:38px;height:38px;flex-shrink:0}.tb-logo img{width:100%;height:100%;object-fit:contain}
+.tb-txt{font-size:12.5px;font-weight:800;letter-spacing:.7px;white-space:nowrap}.tb-txt span{color:var(--orange)}
+.tb-btn{border:1px solid var(--border);background:rgba(255,255,255,.08);color:#fff;padding:7px 13px;border-radius:999px;font-size:11.5px;font-weight:600;cursor:pointer;margin-left:4px;white-space:nowrap}
+.tb-btn:hover{background:rgba(255,255,255,.16)}
+.progress{width:100%;max-width:980px;display:grid;grid-template-columns:repeat(9,1fr);gap:5px;margin-bottom:12px}
+.seg{height:4px;background:rgba(255,255,255,.18);border-radius:4px;overflow:hidden;cursor:pointer}
+.seg>i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--orange));transition:width .35s}
+.seg.done>i{width:100%}
+.stage{width:100%;max-width:980px;min-height:560px;position:relative;border-radius:26px;border:1px solid var(--border);background:radial-gradient(circle at 86% 12%,rgba(249,121,2,.22),transparent 38%),radial-gradient(circle at 12% 88%,rgba(89,165,216,.16),transparent 40%),linear-gradient(155deg,rgba(2,18,48,.97),rgba(3,27,68,.96));box-shadow:0 28px 80px rgba(0,0,0,.55);overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:34px 36px;touch-action:pan-y}
+.stage.dir-mode{background:radial-gradient(circle at 84% 12%,rgba(232,184,109,.22),transparent 40%),radial-gradient(circle at 12% 88%,rgba(249,121,2,.16),transparent 40%),linear-gradient(155deg,rgba(2,18,48,.97),rgba(6,32,74,.96));border-color:rgba(232,184,109,.3)}
+.slide{display:none;animation:si .45s cubic-bezier(.22,1,.36,1)}.slide.active{display:block}
+@keyframes si{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.eyebrow{display:inline-block;padding:5px 13px;border-radius:999px;font-size:10.5px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;background:rgba(249,121,2,.22);border:1px solid rgba(249,121,2,.48);color:#FFC994}
+.dir-mode .eyebrow{background:rgba(232,184,109,.20);border-color:rgba(232,184,109,.5);color:#F6D59B}
+h2.st-title{font-size:clamp(24px,4.5vw,40px);font-weight:800;line-height:1.12;margin-top:12px;letter-spacing:-.5px}
+.serif{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600}
+.lead{color:var(--muted);font-size:clamp(13px,3vw,14.5px);line-height:1.62;margin-top:9px;max-width:700px}
+.cover-wrap{text-align:center;padding:12px 0}
+.cover-logo{width:116px;height:116px;margin:0 auto 20px;filter:drop-shadow(0 20px 44px rgba(0,0,0,.48));animation:fl 4s ease-in-out infinite}
+.cover-logo img{width:100%;height:100%;object-fit:contain}
+.cover-name{font-size:clamp(30px,6vw,56px);font-weight:800;line-height:1.06;margin-top:12px}
+.cover-role{font-size:clamp(14px,3.2vw,16px);color:var(--orange2);margin-top:8px;font-weight:500}.dir-mode .cover-role{color:var(--gold)}
+.cover-line{font-size:clamp(14px,3.3vw,17px);color:rgba(255,255,255,.84);max-width:610px;margin:16px auto 0;line-height:1.6;font-weight:300}
+.start-btn{margin-top:24px;border:none;border-radius:999px;padding:15px 32px;min-height:48px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;background:linear-gradient(90deg,var(--orange),var(--orange2));color:#031B44;box-shadow:0 12px 30px rgba(249,121,2,.4)}
+.dir-mode .start-btn{background:linear-gradient(90deg,var(--gold),var(--orange))}
+.swipe-hint{margin-top:14px;font-size:11px;color:rgba(255,255,255,.46);letter-spacing:1px}
+.tl{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.tl-item{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-left:3px solid var(--orange);border-radius:13px;padding:12px 13px}
+.dir-mode .tl-item{border-left-color:var(--gold)}
+.tl-d{font-size:9.5px;font-weight:700;letter-spacing:1.6px;color:var(--orange2)}.dir-mode .tl-d{color:var(--gold)}
+.tl-t{font-size:13.5px;font-weight:700;margin-top:2px}.tl-p{font-size:11.6px;color:var(--muted);margin-top:3px;line-height:1.45}
+.hero-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}
+.hn{background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:16px;padding:16px 10px;text-align:center}
+.hn .v{font-size:clamp(24px,4vw,36px);font-weight:800}.hn:first-child .v{color:var(--orange2)}.dir-mode .hn:first-child .v{color:var(--gold)}
+.hn .l{font-size:11px;color:var(--muted);margin-top:3px}
+.pill-cloud{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lp{font-size:10.5px;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.11);color:rgba(255,255,255,.88)}
+.lp.hi{background:rgba(249,121,2,.20);border-color:rgba(249,121,2,.45);color:#FFD4AA}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:15px}
+.pc{background:rgba(255,255,255,.055);border:1px solid var(--border);border-radius:14px;padding:13px 14px}
+.ptag{font-size:9.5px;text-transform:uppercase;letter-spacing:1.2px;color:var(--orange2);font-weight:600}.dir-mode .ptag{color:var(--gold)}
+.pname{font-size:15px;font-weight:700;margin-top:3px}.pstat{font-size:22px;font-weight:800;margin-top:4px}.pstat small{font-size:11px;font-weight:500;color:var(--muted)}
+.psub{font-size:11px;color:var(--muted);margin-top:3px}
+.hubs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:14px}
+.hb{background:rgba(255,255,255,.06);border:1px solid var(--border);border-top:3px solid var(--orange);border-radius:14px;padding:14px}
+.dir-mode .hb{border-top-color:var(--gold)}
+.hb b{font-size:26px;display:block}.hb .hn2{font-size:12.5px;font-weight:700;color:var(--orange2);margin-top:2px}.dir-mode .hb .hn2{color:var(--gold)}
+.hb small{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}
+.bars{margin-top:16px;background:rgba(255,255,255,.045);border:1px solid var(--border);border-radius:16px;padding:18px 14px 12px;display:flex;align-items:flex-end;justify-content:space-around;gap:10px;height:180px}
+.bar-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;flex:1}
+.bar-val{font-size:11px;font-weight:700;margin-bottom:4px}
+.bar{width:100%;max-width:62px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--orange2),rgba(249,121,2,.35));transition:height .8s cubic-bezier(.22,1,.36,1)}
+.dir-mode .bar{background:linear-gradient(180deg,var(--gold),rgba(232,184,109,.35))}
+.bar.peak{background:linear-gradient(180deg,#FFB366,var(--orange));box-shadow:0 0 22px rgba(249,121,2,.45)}
+.bar-lbl{font-size:11px;color:var(--muted);margin-top:5px;font-weight:600}
+.spot-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-top:8px}
+.arch{font-size:clamp(22px,3.6vw,34px);color:var(--orange2)}.dir-mode .arch{color:var(--gold)}
+.spot-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px}
+.ss{background:rgba(255,255,255,.065);border:1px solid var(--border);border-radius:15px;padding:14px}
+.ss .sv{font-size:clamp(22px,4vw,28px);font-weight:800}.ss .sl{font-size:10.5px;color:var(--muted);margin-top:2px}
+.letter-box{margin-top:14px;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:15px;padding:16px 18px;font-size:13.5px;line-height:1.68;color:rgba(255,255,255,.9)}
+.letter-box p+p{margin-top:9px}
+.extra-line{margin-top:10px;font-size:11.2px;color:var(--muted);line-height:1.5}
+.mom-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:11px;margin-top:16px}
+.mc{background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:16px;padding:16px}
+.mc .mt{font-size:10px;letter-spacing:1.8px;font-weight:700;color:var(--orange2);text-transform:uppercase}.dir-mode .mc .mt{color:var(--gold)}
+.mc .mp{font-size:13.5px;line-height:1.58;color:rgba(255,255,255,.92);margin-top:6px}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:14px}
+.gal-item{background:rgba(255,255,255,.055);border:1px solid var(--border);border-radius:14px;padding:7px;text-align:center;cursor:pointer;transition:.2s}
+.gal-item:hover{transform:translateY(-3px);border-color:var(--orange)}
+.gal-item img{width:100%;border-radius:8px;display:block}
+.gal-item span{display:block;font-size:10.5px;font-weight:600;color:#fff;margin-top:6px}
+.gal-item button{margin-top:5px;border:none;border-radius:999px;padding:6px 10px;background:var(--orange);color:#fff;font-size:10px;font-weight:700;cursor:pointer;min-height:28px}
+.dir-mode .gal-item button{background:var(--gold);color:#031B44}
+.final-grid{display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:center;margin-top:14px}
+.cert-prev img{width:100%;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.48);cursor:pointer;border:1px solid rgba(255,255,255,.22)}
+.action-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.btn-prim,.btn-sec{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 20px;min-height:46px;border-radius:999px;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer;border:none}
+.btn-prim{background:linear-gradient(90deg,var(--orange),var(--orange2));color:#031B44}
+.dir-mode .btn-prim{background:linear-gradient(90deg,var(--gold),var(--orange))}
+.btn-sec{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);color:#fff}
+.vis-box{margin-top:12px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);font-size:13px;line-height:1.6}
+.vis-box b{color:var(--orange2)}.dir-mode .vis-box b{color:var(--gold)}
+.nav-row{width:100%;max-width:980px;display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:10px}
+.nav-btn{border:1px solid var(--border);background:rgba(255,255,255,.08);color:#fff;padding:11px 20px;min-height:44px;border-radius:999px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.nav-btn:disabled{opacity:.3;cursor:not-allowed}
+.nav-btn.next{background:linear-gradient(90deg,var(--orange),var(--orange2));color:#031B44;border:none;font-weight:800}
+.slide-ind{font-size:12.5px;color:var(--muted)}
+#modal{display:none;position:fixed;inset:0;z-index:200;background:rgba(2,12,28,.92);align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#modal.open{display:flex}.mod-inner{max-width:920px;width:100%;text-align:center}
+.mod-inner img{max-height:76vh;max-width:100%;border-radius:12px;box-shadow:0 24px 70px rgba(0,0,0,.65)}
+.mod-btn{margin-top:14px;padding:11px 22px;min-height:44px;border-radius:999px;border:none;background:#fff;color:#031B44;font-weight:700;cursor:pointer;margin-right:8px}
+@media(max-width:780px){
+  .stage{padding:20px 16px;border-radius:20px;min-height:500px}
+  .gal-grid{grid-template-columns:1fr 1fr}
+  .final-grid{grid-template-columns:1fr}
+  .bars{height:150px;gap:6px;padding:14px 8px 10px}
+  .tb-btn{padding:6px 10px;font-size:11px}
+  .nav-btn{padding:10px 16px;font-size:12.5px}
+}
+@media(max-width:640px){
+  .l-grid{grid-template-columns:1fr !important}
+  .hero-nums{grid-template-columns:1fr 1fr !important}
+  .spot-stats{grid-template-columns:1fr 1fr !important}
+  .mom-grid,.proj-grid,.tl,.hubs-grid{grid-template-columns:1fr !important}
+  .l-pill{font-size:9.5px;letter-spacing:1.2px;padding:6px 12px}
+  .cover-name{font-size:32px}
+  .action-row .btn-prim,.action-row .btn-sec{width:100%}
+  .l-logo{width:86px;height:86px}
+}
+</style>
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+<canvas id="confetti-canvas"></canvas>
+
+<section id="landing">
+  <div class="l-logo"><img src="./assets/yq_circle_badge.png" alt="YantraQ AI Official Logo"></div>
+  <div class="l-pill">YantraQ AI Private Limited | Year-End Story</div>
+  <h1 class="l-title">Our <span>Rewind 2026</span></h1>
+  <p class="l-sub">Combined across <b>Core Team HQ</b>, <b>Admin Panels</b>, and <b>Data Collection</b>: <b>23,053 messages</b>, <b>221,681 words</b>, <b>1,131 unique contributors</b>, and <b>44+ languages</b>. Pick a member to open their 9-slide story and 4 custom trophy cards.</p>
+  <div class="l-sec">Directors | Leadership Edition</div>
+  <div class="l-grid" id="grid-dir" style="max-width:560px;"></div>
+  <div class="l-sec" style="margin-top:22px;">Founding Core Operations Trio</div>
+  <div class="l-grid" id="grid-core"></div>
+  <div class="l-foot">
+    <em>The Geometry of Possibility.</em><br>
+    <div class="l-links" style="margin-top:6px;">
+      <a href="https://yantraqai.com" target="_blank">Website</a>|
+      <a href="https://www.linkedin.com/company/yantraqai/" target="_blank">LinkedIn</a>|
+      <a href="https://www.instagram.com/yantraq.ai" target="_blank">Instagram</a>|
+      <a href="https://whatsapp.com/channel/0029Vb8POur65yDLGum6kI2o" target="_blank">WhatsApp</a>|
+      <a href="https://discord.gg/ArGGHH4CM" target="_blank">Discord</a>
+    </div>
+    <div style="margin-top:6px;font-size:11px;opacity:.75;">Special shoutout to Admin team members Nikita and Charu</div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="topbar">
+    <div class="tb-left" onclick="goHome()"><div class="tb-logo"><img src="./assets/yq_circle_badge.png" alt="YQ"></div><div class="tb-txt">YANTRAQ AI <span>2026</span></div></div>
+    <div><button class="tb-btn" id="auto-btn" onclick="toggleAuto()">&#9654; Auto</button><button class="tb-btn" onclick="goHome()">Team</button></div>
+  </div>
+  <div class="progress" id="progress"></div>
+  <div class="stage" id="stage"></div>
+  <div class="nav-row">
+    <button class="nav-btn" id="prev-btn" onclick="step(-1)">&larr; Prev</button>
+    <div class="slide-ind" id="ind">1 / 9</div>
+    <button class="nav-btn next" id="next-btn" onclick="step(1)">Next &rarr;</button>
+  </div>
+</section>
+
+<div id="modal" onclick="if(event.target===this) closeModal()">
+  <div class="mod-inner">
+    <img id="modal-img" src="" alt="Preview">
+    <div><button class="mod-btn" onclick="dlCurrentModal()">&#11015; Download PNG</button><button class="mod-btn" style="background:rgba(255,255,255,.16);color:#fff" onclick="closeModal()">Close</button></div>
+  </div>
+</div>
+
+<script>
+const DATA = {"org": {"contributors": 1131, "cvs": 716, "women": 506, "countries": 14, "languages": 44, "messages": 23053, "words": 221681, "activeDays": 127, "lateNight": 4585, "hubs": [{"name": "Core Team HQ", "msgs": 13716, "dates": "Aug 21 to Dec 25", "note": "Strategy, leadership, launches, and late-night problem solving"}, {"name": "Admin Panels", "msgs": 7692, "dates": "Aug 15 to Nov 18", "note": "Audits, batch tracking, rework, payouts (with Nikita and Charu)"}, {"name": "Data Collection", "msgs": 1645, "dates": "Aug 15 to Dec 25", "note": "Contributor support, uploads, troubleshooting, and guidance"}], "monthly": [{"m": "Aug", "n": 4610}, {"m": "Sep", "n": 7508}, {"m": "Oct", "n": 6461}, {"m": "Nov", "n": 1544}, {"m": "Dec", "n": 2930}], "timeline": [{"date": "JUL 2026", "title": "Project Mosaic Begins", "desc": "Structured onboarding, task tracking, and India and USA payment reconciliation built the early engine."}, {"date": "AUG 15, 2026", "title": "Admin & Data Ops Kickoff", "desc": "Admin Panels (7,692 msgs) and Data Collection (1,645 msgs) ramped up full contributor coordination."}, {"date": "AUG 21, 2026", "title": "Core Team HQ Created", "desc": "At 11:46 PM, Tanya Rai created Core Team HQ. 13,716 messages of grit, humor, and growth followed."}, {"date": "SEP 7, 2026", "title": "Peak Sprint Day (644 Msgs)", "desc": "Mosaic final payment delivery and Admin Panels push made Sep 7 our busiest day of 2026."}, {"date": "SEP 21, 2026", "title": "CIN & Pvt Ltd Milestone", "desc": "YantraQ AI Private Limited formally transitioned into a corporate Private Limited structure."}, {"date": "OCT 8 to 14", "title": "LinkedIn Live & GST Approved", "desc": "LinkedIn launched (Oct 8), Instagram @yantraq.ai (Oct 12), GSTIN 24AACCY2927M1Z1 approved (Oct 14)."}, {"date": "DEC 14, 2026", "title": "Project Samvaad Named", "desc": "391 form submissions, 288 unique contributors, 21/22 Indian languages active, 277 onboarding emails sent."}, {"date": "DEC 22 to 25", "title": "Dhwani V2 & 1,131 Strong", "desc": "Dhwani V2 production live (93 chunks), Aurora Phase-2 and Larva active, 1,131 unique contributors total."}], "projects": [{"name": "Project Mosaic", "tag": "Jul to Sep | App Data", "stat": "1,029", "unit": "approved apps", "sub": "118 contributors, India and USA reconciliation"}, {"name": "Project Dhwani V1", "tag": "Aug to Nov | Voice", "stat": "2,502", "unit": "audio files delivered", "sub": "86 production contributors, 20+ audios each"}, {"name": "Project Mic Drop", "tag": "Oct | English Voice", "stat": "163", "unit": "approved (61.7%)", "sub": "264 submissions screened end-to-end"}, {"name": "Project Samvaad", "tag": "Dec | Live Pair Audio", "stat": "288", "unit": "unique contributors", "sub": "391 submissions, 21/22 langs, 157 women"}, {"name": "Project VoiceVault", "tag": "Dec | Conversations", "stat": "153", "unit": "unique contributors", "sub": "169 submissions, 8 languages mapped"}, {"name": "Project Dhwani V2", "tag": "Dec | LIVE Production", "stat": "93", "unit": "chunks uploaded", "sub": "80 samples, 18/18 onboarded, 8 languages"}, {"name": "Aurora Phase-2", "tag": "Dec | Active Sampling", "stat": "Live", "unit": "pipeline", "sub": "Structured QA and batch review active"}, {"name": "Project Larva", "tag": "Dec | Feedback & QC", "stat": "Live", "unit": "collated tracker", "sub": "Recording feedback and client handoffs"}, {"name": "Persona Grid", "tag": "Dec | App Mapping", "stat": "Live", "unit": "approved roster", "sub": "Verified contributor matching pipeline"}], "langs": ["Hindi", "English", "Telugu", "Urdu", "Marathi", "Punjabi", "Bengali", "Tamil", "Gujarati", "Kannada", "Kashmiri", "Manipuri", "Odia", "Maithili", "Bhojpuri", "Rajasthani", "Assamese", "Sanskrit", "Malayalam", "Nepali", "Dogri", "Konkani", "Sindhi", "Bodo", "Haryanvi", "Marwari", "Chhattisgarhi", "Garhwali", "Angika", "Awadhi", "Santhali", "Kangri", "Kodava", "Arabic", "Swahili", "French", "Spanish", "German", "Italian", "Portuguese", "Igbo", "Chewa", "Kikuyu", "Efik"]}, "members": {"sangeeta": {"id": "sangeeta", "name": "Sangeeta Agrawal", "role": "Director | YantraQ AI Private Limited", "tier": "director", "badge": "TOP 0.01% | DIRECTOR EDITION", "archetype": "The Anchor of the Team", "coverLine": "Across all 3 hubs: #1 in messages, words, active days, and late-night dedication.", "letterTitle": "Dear Sangeeta,", "letter": ["Earlier today you joked in the Core Team group: \"Mujhe to mail bhi nahi aaya, kisi layak nahi main, mujhe FOMO ho raha hai.\" Today we put it on record forever: without your leadership, there is no YantraQ AI story to rewind.", "Combining Core Team HQ (4,482), Admin Panels (2,284), and Data Collection (292), you led from the very front with 7,058 messages, 51,759 words, 124 active days out of 133, 1,310 late-night check-ins, and 613 early-morning starts.", "Thank you for guiding our company formation, GST approval, client trust, quality standards, and keeping this entire team inspired going into 2027."], "stats": [{"v": "7,058", "l": "Total Messages (#1)"}, {"v": "51,759", "l": "Words Written (#1)"}, {"v": "124", "l": "Active Days (#1)"}, {"v": "1,310", "l": "Late-Night Msgs (#1)"}], "extraStats": "Core Team HQ: 4,482 | Admin Panels: 2,284 | Data Collection: 292 | Peak: Oct 6 (191 msgs) | Streak: 43 days", "moments": [{"tag": "OCT 14 | GST VICTORY", "text": "\"finally company GST aa gaya.\" The evening YantraQ AI Private Limited became official in Ahmedabad."}, {"tag": "DEC 25 | NO MORE FOMO", "text": "Tanya Rai called it right away: \"Aapko top 0.01% ka aaega!\" Now it is official."}, {"tag": "SEP 3 | WARMTH", "text": "Inviting everyone for Mahakal darshan and good food while steering Mosaic payouts and Dhwani audits."}, {"tag": "PENDING FOR 2027", "text": "Two famous 2026 promises carry forward: the 10-hour recording hero and those Gujarati CBs!"}], "wish": "Wishing you and your family a joyful, healthy, and exciting 2027. With respect and gratitude, Team YantraQ AI."}, "tanya": {"id": "tanya", "name": "Tanya Rai", "role": "Director | YantraQ AI Private Limited", "tier": "director", "badge": "TOP 0.01% | DIRECTOR EDITION", "archetype": "The Strategist & Torchbearer", "coverLine": "Created Core Team HQ at 11:46 PM on August 21. #2 voice across all 3 hubs.", "letterTitle": "Dear Tanya,", "letter": ["Another platform might place you in the top 9%, but at YantraQ AI you are firmly Top 0.01%. On August 21 at 11:46 PM, you created Core Team HQ and started everything that followed.", "Across Core Team HQ (2,722) and Admin Panels (1,287), you logged 4,009 messages (#2 overall), 960 late-night reviews (23.9%), 117 active days, and a 43-day streak. You balanced strategy, client relationships, quality standards, and brand aesthetics.", "Thank you for always reminding the team to rest on long nights and leading YantraQ AI forward with warmth, clarity, and high standards."], "stats": [{"v": "4,009", "l": "Total Messages (#2)"}, {"v": "960", "l": "Late-Night Msgs (23.9%)"}, {"v": "117", "l": "Active Days"}, {"v": "139", "l": "Peak Day: Sep 5"}], "extraStats": "Core Team HQ: 2,722 | Admin Panels: 1,287 | 30,097 words | Streak: 43 days", "moments": [{"tag": "AUG 21 | ORIGIN", "text": "At 11:46 PM, Tanya Rai launched Core Team HQ. 13,716 messages of teamwork and growth followed."}, {"tag": "DEC 25 | THE SPARK", "text": "\"YQ k mail se bhejti hu aapko, html pages hi toh create krne h.\" Brought to life right here."}, {"tag": "BRAND EYE", "text": "\"Poster bhi ab hum aesthetic se banayenge, ek hi tone pe rakhenge.\" Inspired every card in this pack."}, {"tag": "HUMAN LEADERSHIP", "text": "From \"Thoda rest bhi kijiye aap\" to \"Hum Philanthropist Pvt. Ltd. hain.\""}], "wish": "Wishing you and your family happiness, good health, and bold milestones in 2027. With respect and gratitude, Team YantraQ AI."}, "akshay": {"id": "akshay", "name": "Akshay Sontakke", "role": "Core Operations & Growth Pillar", "tier": "core", "badge": "CORE PILLAR | 2026 REWIND", "archetype": "The Midnight Engine", "coverLine": "#1 Night Owl (25.7%), #1 Morale Booster (822 laughs), and a 69-day streak.", "letterTitle": "Dear Akshay,", "letter": ["Backend operations, contributor management, onboarding, project handling, QA, payments, outreach, marketing, and growth: you, Sumit, and Rajeev carried the entire engine together across all three YantraQ AI hubs.", "Combining Core Team HQ (2,847), Admin Panels (767), and Data Collection (116), you logged 3,730 messages, 44,493 words (#2 overall), a 69-day streak, 25.7% late-night hustle (#1), and 822 moments of laughter (#1).", "From our very first outreach to Smallest.ai at 12:24 AM to defending Dhwani V2 against rumors, proud to build YantraQ AI beside you."], "stats": [{"v": "3,730", "l": "Total Messages"}, {"v": "25.7%", "l": "Late-Night Hustle (#1)"}, {"v": "822", "l": "Laughs & Morale (#1)"}, {"v": "69", "l": "Day Streak (#2)"}], "extraStats": "Core Team HQ: 2,847 | Admin Panels: 767 | Data Collection: 116 | Peak: Oct 9 (122 msgs)", "moments": [{"tag": "200 CR DREAM", "text": "Sep 21: \"Annual turnover hamara 200 crore se jyada hua to kya krenge?\" Saved forever."}, {"tag": "12:24 AM PITCH", "text": "Aug 25: Drafted the very first business outreach to Smallest.ai while India slept."}, {"tag": "WINDOWS GRIT", "text": "\"Kaha gareeb logo ke paas Mac, Windows wale hai hum.\" Ownership beats hardware every time."}, {"tag": "BRAND DEFENDER", "text": "\"Afwaah me mat jao, Dhwani V2 advanced hai!\" Always standing up for the team."}], "wish": "Wishing you and your family an unstoppable, joyful, and rewarding 2027."}, "sumit": {"id": "sumit", "name": "Sumit Saurabh", "role": "Core Operations & Growth Pillar", "tier": "core", "badge": "CORE PILLAR | 2026 REWIND", "archetype": "The First-Light Catalyst", "coverLine": "#1 Early Bird (375 mornings) and #2 voice in both Admin Panels and Data Collection.", "letterTitle": "Dear Sumit,", "letter": ["Combining all three YantraQ AI hubs reveals the full picture: 3,205 messages, 36,395 words, #2 most active in Admin Panels (1,545), #2 most active in Data Collection (236), and #1 Early Bird (375 morning starts).", "Together with Akshay and Rajeev, you handled backend operations, CB sourcing and onboarding, project execution, payments, marketing, LinkedIn growth, and quick problem solving every single day.", "Whether reading guidelines before sunrise, reassuring contributors that YantraQ AI is genuine, or bringing classic humor, thank you for lifting all of us."], "stats": [{"v": "3,205", "l": "Total Messages"}, {"v": "375", "l": "Early-Morning Starts (#1)"}, {"v": "1,545", "l": "Admin Panels Msgs (#2)"}, {"v": "146", "l": "Peak Day: Sep 7"}], "extraStats": "Core Team HQ: 1,424 | Admin Panels: 1,545 | Data Collection: 236 | Streak: 37 days", "moments": [{"tag": "SEP 17 | GROWTH MODE", "text": "\"Ab to apni bhi company registered hai, hum bhi pitch kr hi sakte hain.\""}, {"tag": "HALL OF FAME", "text": "\"Vasudhaiv kutumbkam, bahan jaisi hi hai.\" Instant 2026 classic!"}, {"tag": "SEP 7 | PEAK SPRINT", "text": "146 messages in one day during our biggest 644-message team sprint."}, {"tag": "TRUST BUILDER", "text": "\"Yes genuine hai. YantraQ AI ka hai. You can share confidently.\""}], "wish": "Wishing you and your family great health, peace, and big wins in 2027."}, "rajeev": {"id": "rajeev", "name": "Rajeev Thakur", "role": "Core Operations, Systems & Growth Pillar", "tier": "core", "badge": "CORE PILLAR | TOP 2% SPIRIT", "archetype": "The Systems Architect", "coverLine": "74-day uninterrupted streak (#1), building the portals, dashboards, and payment backbone.", "letterTitle": "Dear Rajeev,", "letter": ["Congratulations on finishing Top 2% on Deccan Rewind 2026 and turning that single spark into a celebration across all 23,053 messages and 9 projects of YantraQ AI.", "Together with Akshay and Sumit, you carried backend ops, accounts and payment reconciliation, CB management, onboarding, project handling, QA, marketing, and growth while building the automated sheets, dashboards, and portals that let YantraQ AI scale.", "A 74-day consecutive streak (#1), 203 dashboards and docs shared (#1), 44,284 words, and 120 active days out of 133. Quiet consistency that builds lasting companies."], "stats": [{"v": "3,350", "l": "Total Messages"}, {"v": "74", "l": "Day Streak (#1)"}, {"v": "44,284", "l": "Words Written (#3)"}, {"v": "203", "l": "Docs & Dashboards (#1)"}], "extraStats": "Core Team HQ: 2,241 | Admin Panels: 1,066 | Data Collection: 43 | Peak: Sep 6 (91 msgs)", "moments": [{"tag": "AUG 22 | 1:05 AM", "text": "Shipped YantraQ Master Sheet sorting contributors by language, country, age, and gender."}, {"tag": "SEP 7 | MOSAIC", "text": "\"Mosaic ka final payment list!\" On our 644-message peak day across all 3 hubs."}, {"tag": "DEC 14 | NAMKARAN", "text": "Pitched Samvaad, DuoVaani, and YugmVoice. Project Samvaad now serves 288 unique CBs."}, {"tag": "DEC 25 | FULL CIRCLE", "text": "Shared Top 2% Deccan Rewind and sparked the first-ever YantraQ AI Rewind 2026."}], "wish": "Wishing you and your family health, happiness, and big milestones in 2027."}}};
+const MEDIA = {"sangeeta": {"c1": "./cards/card1_hero_sangeeta.png", "c2": "./cards/card2_hustle_sangeeta.png", "c4": "./cards/card4_moments_sangeeta.png", "cert": "./certs/certificate_sangeeta.png"}, "tanya": {"c1": "./cards/card1_hero_tanya.png", "c2": "./cards/card2_hustle_tanya.png", "c4": "./cards/card4_moments_tanya.png", "cert": "./certs/certificate_tanya.png"}, "akshay": {"c1": "./cards/card1_hero_akshay.png", "c2": "./cards/card2_hustle_akshay.png", "c4": "./cards/card4_moments_akshay.png", "cert": "./certs/certificate_akshay.png"}, "sumit": {"c1": "./cards/card1_hero_sumit.png", "c2": "./cards/card2_hustle_sumit.png", "c4": "./cards/card4_moments_sumit.png", "cert": "./certs/certificate_sumit.png"}, "rajeev": {"c1": "./cards/card1_hero_rajeev.png", "c2": "./cards/card2_hustle_rajeev.png", "c4": "./cards/card4_moments_rajeev.png", "cert": "./certs/certificate_rajeev.png"}};
+const SHARED_CARD3 = "./cards/card3_impact_network.png";
+const BADGE_URI = "./assets/yq_circle_badge.png";
+let curM = null, slideIdx = 0, autoTimer = null, modalDl = {uri:'',fn:''};
+const TOTAL = 9;
+
+function initLanding(){
+  const gd=document.getElementById('grid-dir'), gc=document.getElementById('grid-core');
+  Object.values(DATA.members).forEach(m=>{
+    const el=document.createElement('div');
+    el.className='m-card'+(m.tier==='director'?' director':'');
+    el.onclick=()=>openMember(m.id);
+    el.innerHTML=`<div class="m-badge">${m.tier==='director'?'Director | Top 0.01%':'Core Ops Trio'}</div><div class="m-name">${m.name}</div><div class="m-role">${m.archetype}</div><div class="m-cta">Open 9-Slide Rewind &rarr;</div>`;
+    (m.tier==='director'?gd:gc).appendChild(el);
+  });
+}
+function openMember(id){
+  const m=DATA.members[id]; if(!m) return;
+  curM=m; slideIdx=0; stopAuto();
+  document.getElementById('landing').style.display='none';
+  document.getElementById('story').style.display='flex';
+  document.getElementById('stage').className='stage'+(m.tier==='director'?' dir-mode':'');
+  buildSlides(m); showSlide(0);
+  try{history.replaceState(null,'','?m='+id);}catch(e){}
+  window.scrollTo(0,0);
+}
+function goHome(){ stopAuto(); document.getElementById('story').style.display='none'; document.getElementById('landing').style.display='flex'; try{history.replaceState(null,'',location.pathname);}catch(e){} window.scrollTo(0,0); }
+function renderProg(){
+  const p=document.getElementById('progress'); p.innerHTML='';
+  for(let i=0;i<TOTAL;i++){ const s=document.createElement('div'); s.className='seg'+(i<=slideIdx?' done':''); s.innerHTML='<i></i>'; s.onclick=()=>showSlide(i); p.appendChild(s); }
+}
+function buildSlides(m){
+  const o=DATA.org, md=MEDIA[m.id];
+  const maxBar=Math.max(...o.monthly.map(x=>x.n));
+  const barsHtml=o.monthly.map(x=>`<div class="bar-col"><div class="bar-val">${x.n.toLocaleString()}</div><div class="bar${x.n===maxBar?' peak':''}" data-h="${Math.max(12,Math.round(x.n/maxBar*100))}%" style="height:0%"></div><div class="bar-lbl">${x.m}</div></div>`).join('');
+  const hubsHtml=o.hubs.map(h=>`<div class="hb"><b>${h.msgs.toLocaleString()}</b><div class="hn2">${h.name}</div><small>${h.dates} | ${h.note}</small></div>`).join('');
+  const tlHtml=o.timeline.map(t=>`<div class="tl-item"><div class="tl-d">${t.date}</div><div class="tl-t">${t.title}</div><div class="tl-p">${t.desc}</div></div>`).join('');
+  const projHtml=o.projects.map(p=>`<div class="pc"><div class="ptag">${p.tag}</div><div class="pname">${p.name}</div><div class="pstat">${p.stat} <small>${p.unit}</small></div><div class="psub">${p.sub}</div></div>`).join('');
+  const langHtml=o.langs.map((l,i)=>`<span class="lp${i<8?' hi':''}">${l}</span>`).join('');
+  const ssHtml=m.stats.map(s=>`<div class="ss"><div class="sv">${s.v}</div><div class="sl">${s.l}</div></div>`).join('');
+  const letHtml=m.letter.map(p=>`<p>${p}</p>`).join('');
+  const momHtml=m.moments.map(x=>`<div class="mc"><div class="mt">${x.tag}</div><div class="mp">${x.text}</div></div>`).join('');
+  document.getElementById('stage').innerHTML=`
+    <div class="slide" data-i="0"><div class="cover-wrap"><div class="cover-logo"><img src="${BADGE_URI}" alt="YQ"></div><div class="eyebrow">${m.badge}</div><div class="cover-name">${m.name}</div><div class="cover-role">${m.role}</div><p class="cover-line">${m.coverLine}</p><button class="start-btn" onclick="step(1)">Unwrap Your 2026 &rarr;</button><div class="swipe-hint">Tip: Swipe left or right on mobile, or use arrow keys</div></div></div>
+    <div class="slide" data-i="1"><div class="eyebrow">Chapter 01 | Journey</div><h2 class="st-title">From Sheets &amp; Audio to <span class="serif">Pvt Ltd.</span></h2><p class="lead">Verified milestones across 2026 from Drive trackers, our GST certificate, and all 3 WhatsApp hubs.</p><div class="tl">${tlHtml}</div></div>
+    <div class="slide" data-i="2"><div class="eyebrow">Chapter 02 | Network</div><h2 class="st-title">Voices Across India &amp; <span class="serif">the World.</span></h2><div class="hero-nums"><div class="hn"><div class="v count" data-target="${o.contributors}">0</div><div class="l">Unique Contributors</div></div><div class="hn"><div class="v count" data-target="${o.cvs}">0</div><div class="l">CVs Mapped</div></div><div class="hn"><div class="v count" data-target="${o.women}">0</div><div class="l">Women (51.4%)</div></div><div class="hn"><div class="v count" data-target="${o.languages}">0</div><div class="l">Languages</div></div><div class="hn"><div class="v count" data-target="${o.countries}">0</div><div class="l">Countries</div></div></div><div class="pill-cloud">${langHtml}</div><p class="extra-line">1,024 contributors in India plus global reach across ${o.countries}+ countries.</p></div>
+    <div class="slide" data-i="3"><div class="eyebrow">Chapter 03 | Execution</div><h2 class="st-title">9 Initiatives. <span class="serif">One Team.</span></h2><div class="proj-grid">${projHtml}</div></div>
+    <div class="slide" data-i="4"><div class="eyebrow">Chapter 04 | All 3 Operations Hubs</div><h2 class="st-title">23,053 Messages. <span class="serif">Zero Excuses.</span></h2><p class="lead">Combined from Aug 15 to Dec 25, 2026: 221,681 words written (about 3 novels), 4,585 late-night msgs, peak day Sep 7 (644 msgs).</p><div class="hubs-grid">${hubsHtml}</div><div class="bars">${barsHtml}</div></div>
+    <div class="slide" data-i="5"><div class="eyebrow">${m.badge}</div><div class="spot-head"><h2 class="st-title" style="margin-top:6px;">${m.name}</h2><div class="arch serif">${m.archetype}</div></div><div class="spot-stats">${ssHtml}</div><div class="extra-line">${m.extraStats}</div><div class="letter-box"><p><b>${m.letterTitle}</b></p>${letHtml}</div></div>
+    <div class="slide" data-i="6"><div class="eyebrow">Chapter 06 | Hall of Fame</div><h2 class="st-title">Moments &amp; Laughs <span class="serif">We Won't Forget.</span></h2><div class="mom-grid">${momHtml}</div></div>
+    <div class="slide" data-i="7"><div class="eyebrow">Chapter 07 | Card Gallery</div><h2 class="st-title">4 Shareable <span class="serif">Trophy Cards.</span></h2><p class="lead">Tap any card to preview full-size, or download for LinkedIn, WhatsApp Status, and Instagram.</p>
+      <div class="gal-grid">
+        <div class="gal-item" onclick="previewImg(MEDIA['${m.id}'].c1,'YantraQ_Card1_Hero_${m.id}.png')"><img src="${md.c1}" alt="Hero"><span>1. Hero Trophy</span><button onclick="event.stopPropagation();dlUri(MEDIA['${m.id}'].c1,'YantraQ_Card1_Hero_${m.id}.png')">&#11015; PNG</button></div>
+        <div class="gal-item" onclick="previewImg(MEDIA['${m.id}'].c2,'YantraQ_Card2_Hustle_${m.id}.png')"><img src="${md.c2}" alt="Hustle"><span>2. 3-Hub Hustle</span><button onclick="event.stopPropagation();dlUri(MEDIA['${m.id}'].c2,'YantraQ_Card2_Hustle_${m.id}.png')">&#11015; PNG</button></div>
+        <div class="gal-item" onclick="previewImg(SHARED_CARD3,'YantraQ_Card3_Milestones_2026.png')"><img src="${SHARED_CARD3}" alt="Milestones"><span>3. Milestones</span><button onclick="event.stopPropagation();dlUri(SHARED_CARD3,'YantraQ_Card3_Milestones_2026.png')">&#11015; PNG</button></div>
+        <div class="gal-item" onclick="previewImg(MEDIA['${m.id}'].c4,'YantraQ_Card4_Moments_${m.id}.png')"><img src="${md.c4}" alt="Moments"><span>4. Moments</span><button onclick="event.stopPropagation();dlUri(MEDIA['${m.id}'].c4,'YantraQ_Card4_Moments_${m.id}.png')">&#11015; PNG</button></div>
+      </div>
+    </div>
+    <div class="slide" data-i="8"><div class="eyebrow">Chapter 08 | Official Certificate</div><h2 class="st-title">Signed &amp; Sealed for <span class="serif">2026.</span></h2>
+      <div class="final-grid">
+        <div class="cert-prev" onclick="previewImg(MEDIA['${m.id}'].cert,'YantraQ_Certificate_2026_${m.id}.png')"><img src="${md.cert}" alt="Signed Certificate"></div>
+        <div>
+          <p class="lead" style="margin-top:0;">${m.wish}</p>
+          <div class="vis-box"><b>2026:</b> We Built the Foundation.<br><b>2027:</b> We Grow Together.<br><span style="font-size:12px;color:rgba(255,255,255,.65);">Digitally signed by Directors Sangeeta Agrawal and Tanya Rai.</span></div>
+          <div class="action-row">
+            <button class="btn-prim" onclick="dlUri(MEDIA['${m.id}'].cert,'YantraQ_Certificate_2026_${m.id}.png')">&#11015; Download Certificate</button>
+            <button class="btn-sec" onclick="dlUri(MEDIA['${m.id}'].c1,'YantraQ_Card1_Hero_${m.id}.png')">&#11015; Hero Card</button>
+          </div>
+          <p class="extra-line" style="margin-top:14px;"><b style="color:#fff;">YantraQ AI Private Limited</b> | Ahmedabad, Gujarat | GSTIN 24AACCY2927M1Z1<br><em>The Geometry of Possibility.</em> | <a href="https://yantraqai.com" target="_blank" style="color:var(--orange2);">yantraqai.com</a></p>
+        </div>
+      </div>
+    </div>
+  `;
+}
+function showSlide(i){
+  slideIdx=Math.max(0,Math.min(TOTAL-1,i));
+  document.querySelectorAll('.slide').forEach((el,idx)=>el.classList.toggle('active',idx===slideIdx));
+  renderProg();
+  document.getElementById('ind').textContent=(slideIdx+1)+' / '+TOTAL;
+  document.getElementById('prev-btn').disabled=slideIdx===0;
+  document.getElementById('next-btn').disabled=slideIdx===TOTAL-1;
+  document.getElementById('next-btn').innerHTML=slideIdx===TOTAL-1?'Done &#10024;':'Next &rarr;';
+  if(slideIdx===2) animCounts();
+  if(slideIdx===4) setTimeout(()=>document.querySelectorAll('.bar').forEach(b=>b.style.height=b.dataset.h),80);
+  if(slideIdx===5||slideIdx===8) confetti();
+}
+function step(d){ showSlide(slideIdx+d); }
+function animCounts(){
+  document.querySelectorAll('.count').forEach(el=>{
+    const t=parseInt(el.dataset.target,10), st=performance.now();
+    (function tk(now){ const p=Math.min(1,(now-st)/900); el.textContent=Math.round(t*(1-Math.pow(1-p,3))).toLocaleString(); if(p<1) requestAnimationFrame(tk); })(st);
+  });
+}
+function toggleAuto(){
+  const b=document.getElementById('auto-btn');
+  if(autoTimer) stopAuto();
+  else { b.innerHTML='&#9208; Pause'; autoTimer=setInterval(()=>slideIdx<TOTAL-1?step(1):stopAuto(),6500); }
+}
+function stopAuto(){ if(autoTimer){clearInterval(autoTimer);autoTimer=null} document.getElementById('auto-btn').innerHTML='&#9654; Auto'; }
+function dlUri(u,f){ const a=document.createElement('a'); a.href=u; a.download=f; document.body.appendChild(a); a.click(); a.remove(); }
+function previewImg(u,f){ modalDl={uri:u,fn:f}; document.getElementById('modal-img').src=u; document.getElementById('modal').classList.add('open'); }
+function closeModal(){ document.getElementById('modal').classList.remove('open'); }
+function dlCurrentModal(){ if(modalDl.uri) dlUri(modalDl.uri,modalDl.fn); }
+document.addEventListener('keydown',e=>{ if(document.getElementById('story').style.display!=='flex') return; if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); if(e.key==='Escape') closeModal(); });
+// Mobile swipe gestures for iPhone & Android
+(function(){
+  let sx=0, sy=0;
+  const st=document.getElementById('stage');
+  st.addEventListener('touchstart',e=>{ if(e.touches.length===1){ sx=e.touches[0].clientX; sy=e.touches[0].clientY; } },{passive:true});
+  st.addEventListener('touchend',e=>{
+    if(e.changedTouches.length===1){
+      const dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
+      if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.4){ step(dx<0?1:-1); }
+    }
+  },{passive:true});
+})();
+(function(){
+  const c=document.getElementById('bg-canvas'),ctx=c.getContext('2d'); let W,H,pts=[];
+  function rz(){W=c.width=innerWidth;H=c.height=innerHeight} rz(); addEventListener('resize',rz);
+  for(let i=0;i<36;i++) pts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.6,vx:(Math.random()-.5)*.24,vy:(Math.random()-.5)*.24,o:Math.random()>.72});
+  (function lp(){ctx.clearRect(0,0,W,H);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=p.o?'rgba(249,121,2,.58)':'rgba(255,255,255,.22)';ctx.fill()}requestAnimationFrame(lp)})();
+})();
+function confetti(){
+  const c=document.getElementById('confetti-canvas'),ctx=c.getContext('2d'); c.width=innerWidth;c.height=innerHeight;
+  const cols=['#E8B86D','#F97902','#FF9A33','#FFFFFF','#59A5D8'];
+  const ps=Array.from({length:85},()=>({x:c.width/2+(Math.random()-.5)*220,y:c.height*.32,vx:(Math.random()-.5)*11,vy:-Math.random()*11-2,s:Math.random()*7+4,col:cols[Math.floor(Math.random()*cols.length)],rot:Math.random()*360,vr:(Math.random()-.5)*10,life:1}));
+  (function fr(){ctx.clearRect(0,0,c.width,c.height);let al=false;for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.28;p.rot+=p.vr;p.life-=.012;if(p.life>0){al=true;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot*Math.PI/180);ctx.globalAlpha=Math.max(0,p.life);ctx.fillStyle=p.col;ctx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);ctx.restore()}}if(al)requestAnimationFrame(fr);else ctx.clearRect(0,0,c.width,c.height)})();
+}
+initLanding();
+const pr=new URLSearchParams(location.search);
+if(pr.get('m')&&DATA.members[pr.get('m')]) openMember(pr.get('m'));
+</script>
+</body>
+</html>
